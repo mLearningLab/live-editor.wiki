@@ -32,3 +32,24 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
         * `Avatar.r_knee`
     * Example: `avatar.rotate(r_arm, 30);`
 
+### An Example (try out in avatar.html page)
+
+    // DIGITAL PUPPETS IN KHAN ACADEMY
+    var pt = new Avatar("panther");
+    var sr = new Avatar("squirrel");
+    pt.scale(0.5);
+    sr.scale(0.1);
+    noCursor();
+    
+    var draw = function()
+    {
+        fill(127, 165, 176, 99);
+        rect(0,0,400,400);
+        sr.draw(90,mouseY+90);
+        pt.rotate(Avatar.l_arm,   random(-5,5));
+        pt.rotate(Avatar.l_elbow, random(-5,5));
+        pt.rotate(Avatar.r_arm,   random(-5,5));
+        pt.rotate(Avatar.r_elbow, random(-5,5));
+        pt.rotate(Avatar.hip,     random(-5,5));
+        pt.draw(mouseX,mouseY);
+    };
