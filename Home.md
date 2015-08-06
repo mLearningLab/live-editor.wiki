@@ -18,19 +18,22 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
 * To create: `var avatar = new Avatar("panther");`
 * To scale: `avatar.scale(0.25);`
 * To draw: `avatar.draw(x,y);`
+* Wave animation:
+    * `avatar.setWave(frames);`
+    * `avatar.wave(); // inside draw function`
 * To animate: `avatar.rotate(joint,degrees);`
     * Valid joint values are: 
-        * `Avatar.head`
-        * `Avatar.l_arm`
-        * `Avatar.l_elbow`
-        * `Avatar.r_arm`
-        * `Avatar.r_elbow`
-        * `Avatar.hip`
-        * `Avatar.l_leg`
-        * `Avatar.l_knee`
-        * `Avatar.r_leg`
-        * `Avatar.r_knee`
-    * Example: `avatar.rotate(r_arm, 30);`
+        * `Avatar.Head`
+        * `Avatar.LArm`
+        * `Avatar.LElbow`
+        * `Avatar.RArm`
+        * `Avatar.RElbow`
+        * `Avatar.Hip`
+        * `Avatar.LLeg`
+        * `Avatar.LKnee`
+        * `Avatar.RLeg`
+        * `Avatar.RKnee`
+    * Example: `avatar.rotate(RArm, 30);`
 
 ### An Example (try out in avatar.html page)
 
@@ -39,12 +42,13 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
     var sr = new Avatar("squirrel");
     pt.scale(0.5);
     sr.scale(0.1);
+    sr.startWave(199);
     noCursor();
-    
     var draw = function()
     {
         fill(127, 165, 176, 99);
         rect(0,0,400,400);
+        sr.wave();
         sr.draw(90,mouseY+90);
         pt.rotate(Avatar.l_arm,   random(-5,5));
         pt.rotate(Avatar.l_elbow, random(-5,5));
