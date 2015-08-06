@@ -50,10 +50,10 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
         rect(0,0,400,400);
         sr.wave();
         sr.draw(90,mouseY+90);
-        pt.rotate(Avatar.l_arm,   random(-5,5));
-        pt.rotate(Avatar.l_elbow, random(-5,5));
-        pt.rotate(Avatar.r_arm,   random(-5,5));
-        pt.rotate(Avatar.r_elbow, random(-5,5));
-        pt.rotate(Avatar.hip,     random(-5,5));
+        pt.rotate(pt.LArm,   random(-5,5));
+        pt.rotate(pt.LElbow, random(-5,5));
+        pt.rotate(pt.RArm,   random(-5,5));
+        pt.rotate(pt.RElbow, random(-5,5));
+        pt.rotate(pt.Hip,    random(-5,5));
         pt.draw(mouseX,mouseY);
     };
