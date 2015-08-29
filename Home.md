@@ -35,4 +35,5 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
         * `Avatar.RK`, `Avatar.RodillaDer`
     * Example: `avatar.rotate(RA, 30);`
 * See [script md00 examples](https://gist.github.com/albertochiwas)
+* Test [Programmable Digital Puppets](http://podcast.itch.edu.mx/live-code) 
 
