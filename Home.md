@@ -17,7 +17,7 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
 ### Puppet/Avatar API:
 * To create: `var avatar = new Avatar("panther");`
 * To scale: `avatar.scale(0.25);`
-* To draw: `avatar.draw(x,y);`
+* To draw: `avatar.draw(x,y);` & `avatar.drawPivots(x,y);`
 * Wave animation:
     * `avatar.setWave(frames);`
     * `avatar.wave(); // inside draw function`
@@ -36,4 +36,3 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
     * Example: `avatar.rotate(RA, 30);`
 * See [script md00 examples](https://gist.github.com/albertochiwas)
 * Test [Programmable Digital Puppets](http://podcast.itch.edu.mx/live-code) 
-
