@@ -23,37 +23,16 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
     * `avatar.wave(); // inside draw function`
 * To animate: `avatar.rotate(joint,degrees);`
     * Valid joint values are: 
-        * `Avatar.Head`
-        * `Avatar.LArm`
-        * `Avatar.LElbow`
-        * `Avatar.RArm`
-        * `Avatar.RElbow`
-        * `Avatar.Hip`
-        * `Avatar.LLeg`
-        * `Avatar.LKnee`
-        * `Avatar.RLeg`
-        * `Avatar.RKnee`
-    * Example: `avatar.rotate(RArm, 30);`
+        * `Avatar.Head`, `Avatar.Cabeza` 
+        * `Avatar.LA`, `Avatar.BrazoIzq`
+        * `Avatar.LE`, `Avatar.CodoIzq`
+        * `Avatar.RA`, `Avatar.BrazoDer`
+        * `Avatar.RE`, `Avatar.CodoDer`
+        * `Avatar.Hip`, , `Avatar.Tail`, `Avatar.Cadera`, `Avatar.Rabo`
+        * `Avatar.LL`, `Avatar.PiernaIzq`
+        * `Avatar.LK`, `Avatar.RodillaIzq`
+        * `Avatar.RL`, `Avatar.PiernaDer`
+        * `Avatar.RK`, `Avatar.RodillaDer`
+    * Example: `avatar.rotate(RA, 30);`
+* See [script md00 examples](https://gist.github.com/albertochiwas)
 
-### An Example (try out in avatar.html page)
-
-    // DIGITAL PUPPETS IN KHAN ACADEMY
-    var pt = new Avatar("panther");
-    var sr = new Avatar("squirrel");
-    pt.scale(0.5);
-    sr.scale(0.1);
-    sr.startWave(199);
-    noCursor();
-    var draw = function()
-    {
-        fill(127, 165, 176, 99);
-        rect(0,0,400,400);
-        sr.wave();
-        sr.draw(90,mouseY+90);
-        pt.rotate(pt.LArm,   random(-5,5));
-        pt.rotate(pt.LElbow, random(-5,5));
-        pt.rotate(pt.RArm,   random(-5,5));
-        pt.rotate(pt.RElbow, random(-5,5));
-        pt.rotate(pt.Hip,    random(-5,5));
-        pt.draw(mouseX,mouseY);
-    };
