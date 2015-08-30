@@ -16,7 +16,7 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
 ### Puppet/Avatar API:
 * Create any number of avatar objects
   * Create: `var avatar = new Avatar("panther");`
-  * Existing avatar names: `squirrel`, `squirrel2`, `squirrel3`, `panther`, `pantera`.
+  * Existing avatar names: `squirrel`, `squirrel2`, `squirrel3`, `panther`, `pantera`
 * To scale: `avatar.scale(0.25);`
 * To draw:
   * Normal:  `avatar.draw(x,y);`
@@ -27,16 +27,16 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
     * Inside draw function: `avatar.wave();`
 * Move avatar articulations
   * Joints are values from 0 to 9, or names: 
-    0. `Avatar.Head`, `Avatar.Cabeza` 
-    1. `Avatar.LA`, `Avatar.BrazoIzq`
-    2. `Avatar.LE`, `Avatar.CodoIzq`
-    3. `Avatar.RA`, `Avatar.BrazoDer`
-    4. `Avatar.RE`, `Avatar.CodoDer`
-    5. `Avatar.Hip`, , `Avatar.Tail`, `Avatar.Cadera`, `Avatar.Rabo`
-    6. `Avatar.LL`, `Avatar.PiernaIzq`
-    7. `Avatar.LK`, `Avatar.RodillaIzq`
-    8. `Avatar.RL`, `Avatar.PiernaDer`
-    9. `Avatar.RK`, `Avatar.RodillaDer`
+    * 0. `Avatar.Head`, `Avatar.Cabeza` 
+    * 1. `Avatar.LA`, `Avatar.BrazoIzq`
+    * 2. `Avatar.LE`, `Avatar.CodoIzq`
+    * 3. `Avatar.RA`, `Avatar.BrazoDer`
+    * 4. `Avatar.RE`, `Avatar.CodoDer`
+    * 5. `Avatar.Hip`, , `Avatar.Tail`, `Avatar.Cadera`, `Avatar.Rabo`
+    * 6. `Avatar.LL`, `Avatar.PiernaIzq`
+    * 7. `Avatar.LK`, `Avatar.RodillaIzq`
+    * 8. `Avatar.RL`, `Avatar.PiernaDer`
+    * 9. `Avatar.RK`, `Avatar.RodillaDer`
   * Total number of articulations: `Avatar.Joints`
   * Rotate one articulation: `avatar.rotate(0, degrees);`
   * Rotate puppet: `avatar.rotateAll(degrees);`
