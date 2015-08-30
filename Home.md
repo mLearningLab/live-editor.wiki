@@ -11,32 +11,39 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
 * Open web browser at `localhost//live-editor/demos/simple/avatar.html`
 
 ### Puppet designs:
-* Existing avatars names: `squirrel`, `panther`.
-* Avatar are located at `build/images/puppets` folder.
+* Avatars are located at `build/images/puppets` folder.
 
 ### Puppet/Avatar API:
-* To create: `var avatar = new Avatar("panther");`
+* Create any number of avatar objects
+  * Create: `var avatar = new Avatar("panther");`
+  * Existing avatar names: `squirrel`, `squirrel2`, `squirrel3`, `panther`, `pantera`.
 * To scale: `avatar.scale(0.25);`
 * To draw:
   * Normal:  `avatar.draw(x,y);`
   * Testing: `avatar.drawPivots(x,y);`
 * High-level animations:
-    * Avatar waving (saludar):
-      * `avatar.setWave(frames);`
-      * `avatar.wave(); // inside draw function`
-* To animate: `avatar.rotate(joint,degrees);`
-    * Total number of joints or articulations: `Avatar.Joints`
-    * Valid joint values are: 
-        * `Avatar.Head`, `Avatar.Cabeza` 
-        * `Avatar.LA`, `Avatar.BrazoIzq`
-        * `Avatar.LE`, `Avatar.CodoIzq`
-        * `Avatar.RA`, `Avatar.BrazoDer`
-        * `Avatar.RE`, `Avatar.CodoDer`
-        * `Avatar.Hip`, , `Avatar.Tail`, `Avatar.Cadera`, `Avatar.Rabo`
-        * `Avatar.LL`, `Avatar.PiernaIzq`
-        * `Avatar.LK`, `Avatar.RodillaIzq`
-        * `Avatar.RL`, `Avatar.PiernaDer`
-        * `Avatar.RK`, `Avatar.RodillaDer`
-    * Example: `avatar.rotate(RA, 30);`
+  * Avatar waving (saludar):
+    * To initialize: `avatar.setWave(frames);`
+    * Inside draw function: `avatar.wave();`
+* Move avatar articulations
+  * Joints are values from 0 to 9, or names: 
+    0. `Avatar.Head`, `Avatar.Cabeza` 
+    1. `Avatar.LA`, `Avatar.BrazoIzq`
+    2. `Avatar.LE`, `Avatar.CodoIzq`
+    3. `Avatar.RA`, `Avatar.BrazoDer`
+    4. `Avatar.RE`, `Avatar.CodoDer`
+    5. `Avatar.Hip`, , `Avatar.Tail`, `Avatar.Cadera`, `Avatar.Rabo`
+    6. `Avatar.LL`, `Avatar.PiernaIzq`
+    7. `Avatar.LK`, `Avatar.RodillaIzq`
+    8. `Avatar.RL`, `Avatar.PiernaDer`
+    9. `Avatar.RK`, `Avatar.RodillaDer`
+  * Total number of articulations: `Avatar.Joints`
+  * Rotate one articulation: `avatar.rotate(0, degrees);`
+  * Rotate puppet: `avatar.rotateAll(degrees);`
+  * Adjust angle: `avatar.setAngle(1, 45);`
+  * Get joint angle: `avatar.getAngle(avatar.Head);`
+  * Set articulation range limit: `avatar.setLimit(avatar.Head, -15, 15);`
+  * Set all angle limits: `avatar.setLimits([[-9,9],[0,100],...,[-20,20]]);`
+  * Degrees are values between -180 and 180
 * See [script md00 examples](https://gist.github.com/albertochiwas)
 * Test [Programmable Digital Puppets](http://podcast.itch.edu.mx/live-code) 
