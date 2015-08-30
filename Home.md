@@ -22,6 +22,7 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
     * `avatar.setWave(frames);`
     * `avatar.wave(); // inside draw function`
 * To animate: `avatar.rotate(joint,degrees);`
+    * Total number of joints or articulations: `Avatar.Joints`
     * Valid joint values are: 
         * `Avatar.Head`, `Avatar.Cabeza` 
         * `Avatar.LA`, `Avatar.BrazoIzq`
