@@ -17,10 +17,13 @@ This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) projec
 ### Puppet/Avatar API:
 * To create: `var avatar = new Avatar("panther");`
 * To scale: `avatar.scale(0.25);`
-* To draw: `avatar.draw(x,y);` & `avatar.drawPivots(x,y);`
-* Wave animation:
-    * `avatar.setWave(frames);`
-    * `avatar.wave(); // inside draw function`
+* To draw:
+  * Normal:  `avatar.draw(x,y);`
+  * Testing: `avatar.drawPivots(x,y);`
+* High-level animations:
+    * Avatar waving (saludar):
+      * `avatar.setWave(frames);`
+      * `avatar.wave(); // inside draw function`
 * To animate: `avatar.rotate(joint,degrees);`
     * Total number of joints or articulations: `Avatar.Joints`
     * Valid joint values are: 
