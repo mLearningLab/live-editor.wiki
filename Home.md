@@ -1,4 +1,4 @@
-### Welcome to the Animate Avatar live-editor wiki!
+### Welcome to the Programmable Digital Puppet live-editor wiki!
 
 This is a fork of [Khan/live-editor](https://github.com/Khan/live-editor) project for developing programable and articulated **digital puppets** for Khan Academy Javascript/ProcessingJS editor
 
